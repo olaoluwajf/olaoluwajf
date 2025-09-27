@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Joshua — Frontend Developer
 
-<!--
-**olaoluwajf/olaoluwajf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I specialize in crafting seamless, scalable frontend experiences with **TypeScript** and **ReactJS**.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 💻 **Frontend Developer** passionate about building interactive web applications
+- 🔥 Skilled in **TypeScript**, **ReactJS**, and leveraging **GitHub** for collaborative development
+- 🎯 Focused on creating user-centric, modern interfaces
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 Featured Projects
+
+- [Soundstore Ecommerce](https://github.com/olaoluwajf/soundstore-ecommerce)  
+  *An end-to-end ecommerce platform for music gear — built with robust frontend architecture.*
+
+- [Ikam Technologies Website](https://github.com/olaoluwajf/ikam-technologies-website)  
+  *Corporate website for Ikam Technologies, showcasing innovative web solutions.*
+
+- [Music Visualizer Generator](https://github.com/olaoluwajf/music-visualizer-generator)  
+  *A creative tool to generate stunning music visualizations in real-time.*
+
+## 🛠️ Skills
+
+- **Languages & Frameworks:** TypeScript, JavaScript, ReactJS
+- **Tools:** GitHub, VSCode, Figma, REST APIs
+- **Practices:** Responsive Design, Component Architecture, Code Reviews
+
+## 📈 GitHub Stats
+
+![Olaoluwa's GitHub Stats](https://github-readme-stats.vercel.app/api?username=olaoluwajf&show_icons=true&theme=radical)
+
+---
+
+Let’s connect and build something amazing! 🚀
