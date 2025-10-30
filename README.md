@@ -20,8 +20,8 @@ Welcome to my GitHub profile! I specialize in crafting seamless, scalable fronte
 
 ## 🛠️ Skills
 
-- **Languages & Frameworks:** TypeScript, JavaScript, ReactJS
-- **Tools:** GitHub, VSCode, Figma, REST APIs
+- **Languages & Frameworks:** TypeScript, JavaScript, ReactJS, NextJS
+- **Tools:** GitHub, VSCode, Figma, REST APIs, Firebase
 - **Practices:** Responsive Design, Component Architecture, Code Reviews
 
 ## 📈 GitHub Stats
